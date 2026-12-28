@@ -64,6 +64,7 @@ nombre indicado en `image`:
 
 | Paper | Archivo |
 |---|---|
+| Oxidation degree and patterning… | `graphene_oxide.jpg` ✓ |
 | Ultrafast thermal sintering… | `ultrafast_sintering.jpg` ✓ |
 | Fitting and validation of a hybrid interatomic potential… | `hybrid_potential.jpg` ✓ |
 | Dynamic strength of iron… | `iron_inner_core.png` |

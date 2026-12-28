@@ -5,6 +5,16 @@
 // abstract_es / abstract_en: resumen corto (2–3 oraciones). Vacío = no se muestra.
 window.NEWS_PAPERS = [
   {
+    image: 'img/novedades/graphene_oxide.jpg',
+    title: 'Oxidation degree and patterning control tensile failure in single-layer graphene oxide sheets',
+    authors: 'N Plaza-Alcafuz, J Rojas-Nunez, A Garcia-Garcia, EM Bringa, SE Baltazar',
+    venue: 'Carbon',
+    year: '2026',
+    url: 'https://doi.org/10.1016/j.carbon.2026.122488',
+    abstract_es: 'Experimentos y dinámica molecular muestran que la falla a tracción de láminas de óxido de grafeno depende de cuánto oxígeno contienen y de cómo se distribuye. Cuando el óxido forma islas, la fractura se inicia en la interfaz con el grafeno, y la resistencia crece con la fracción de grafeno en la sección perpendicular a la carga.',
+    abstract_en: 'Experiments and molecular dynamics show that tensile failure of graphene oxide sheets depends on both oxygen content and how it is distributed. When the oxide forms islands, fracture starts at the interface with graphene, and strength increases with the fraction of graphene across the section perpendicular to loading.',
+  },
+  {
     image: 'img/novedades/ultrafast_sintering.jpg',
     title: 'Ultrafast thermal sintering controls thermal transport in high-entropy alloy nanoparticle junctions',
     authors: 'G Mora-Barzaga, P Inostroza, F Valencia, EM Bringa',

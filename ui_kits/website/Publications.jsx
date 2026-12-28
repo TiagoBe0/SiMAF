@@ -91,6 +91,19 @@ window.Publications = function Publications({ lang, limit }) {
   const allPubs = [
   {
     "year": "2026",
+    "title": "Oxidation degree and patterning control tensile failure in single-layer graphene oxide sheets",
+    "authors": "N Plaza-Alcafuz, J Rojas-Nunez, A Garcia-Garcia, EM Bringa, SE Baltazar",
+    "venue": "Carbon",
+    "volume": "122488",
+    "url": "https://doi.org/10.1016/j.carbon.2026.122488",
+    "image": "img/novedades/graphene_oxide.jpg",
+    "investigators": [
+      "Eduardo M. Bringa"
+    ],
+    "news": true
+  },
+  {
+    "year": "2026",
     "title": "Ultrafast thermal sintering controls thermal transport in high-entropy alloy nanoparticle junctions",
     "authors": "G Mora-Barzaga, P Inostroza, F Valencia, EM Bringa",
     "venue": "International Journal of Heat and Mass Transfer",
@@ -142,8 +155,7 @@ window.Publications = function Publications({ lang, limit }) {
       "Eduardo M. Bringa",
       "Geraudys Mora-Barzaga",
       "Orlando Deluigi"
-    ],
-    "news": true
+    ]
   },
   {
     "year": "2026",
