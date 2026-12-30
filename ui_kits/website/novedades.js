@@ -3,7 +3,22 @@
 // image: ruta relativa a ui_kits/website/, p. ej. 'img/novedades/ultrafast_sintering.jpg'.
 //        Si es null o el archivo no existe, se muestra una portada genérica.
 // abstract_es / abstract_en: resumen corto (2–3 oraciones). Vacío = no se muestra.
+// Entradas que no son papers: title_es / title_en y venue_es / venue_en reemplazan a
+// title y venue según el idioma; full: true muestra el texto completo, sin recortar.
 window.NEWS_PAPERS = [
+  {
+    image: 'img/novedades/resumen_2026.jpg',
+    title_es: 'SiMAF 2026: un año de simulaciones, publicaciones y colaboraciones',
+    title_en: 'SiMAF 2026: a year of simulations, publications and collaborations',
+    authors: '',
+    venue_es: 'Resumen del año',
+    venue_en: 'Year in review',
+    year: '2026',
+    url: '',
+    full: true,
+    abstract_es: 'Cerramos el año con 13 publicaciones en revistas internacionales y 2 en revistas nacionales, además de numerosas presentaciones en conferencias internacionales y nacionales. Estudiamos aleaciones de alta entropía, magnetismo a escala atómica, hierro en condiciones del núcleo terrestre y óxido de grafeno, junto a colegas de Chile, Alemania, Estados Unidos y México. ¡Gracias a quienes lo hicieron posible!',
+    abstract_en: "We close the year with 13 publications in international journals and 2 in national journals, along with numerous presentations at international and national conferences. We studied high-entropy alloys, atomic-scale magnetism, iron at Earth's core conditions and graphene oxide, together with colleagues from Chile, Germany, the United States and Mexico. Thank you to everyone who made it possible!",
+  },
   {
     image: 'img/novedades/graphene_oxide.jpg',
     title: 'Oxidation degree and patterning control tensile failure in single-layer graphene oxide sheets',

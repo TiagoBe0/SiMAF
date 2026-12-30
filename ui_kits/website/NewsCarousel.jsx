@@ -35,6 +35,8 @@ window.NewsCarousel = function NewsCarousel({ lang }) {
   if (!count) return null;
   const p = papers[current];
   const abstract = lang === 'es' ? p.abstract_es : p.abstract_en;
+  const title = p[`title_${lang}`] || p.title;
+  const venue = p[`venue_${lang}`] || p.venue;
   const go = step => setCurrent(i => (i + step + count) % count);
 
   return (
@@ -79,10 +81,10 @@ window.NewsCarousel = function NewsCarousel({ lang }) {
           <NewsCarouselImage paper={p} index={current} />
         </div>
         <div style={ncStyles.body}>
-          <div style={ncStyles.meta}>{p.venue} · {p.year}</div>
-          <h3 style={ncStyles.title}>{p.title}</h3>
+          <div style={ncStyles.meta}>{venue} · {p.year}</div>
+          <h3 style={ncStyles.title}>{title}</h3>
           {p.authors && <div style={ncStyles.authors}>{p.authors}</div>}
-          {abstract && <p style={ncStyles.abstract}>{abstract}</p>}
+          {abstract && <p style={p.full ? {...ncStyles.abstract, WebkitLineClamp:'unset'} : ncStyles.abstract}>{abstract}</p>}
           {p.url && (
             <a className="news-carousel-link" href={p.url} target="_blank" rel="noopener" style={ncStyles.link}>
               {lang === 'es' ? 'Leer artículo ↗' : 'Read article ↗'}
